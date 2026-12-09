@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Viewfinder corners -->
+    <path
+        android:pathData="M32,42 V32 H42 M66,32 H76 V42 M76,66 V76 H66 M42,76 H32 V66"
+        android:strokeWidth="4"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Code blocks -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M41,41 h11 v11 h-11 z M56,41 h11 v11 h-11 z M41,56 h11 v11 h-11 z M56,56 h5 v5 h-5 z M62,62 h5 v5 h-5 z" />
+</vector>
